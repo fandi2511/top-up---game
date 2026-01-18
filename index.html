@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Top Up Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Top Up Game</h1>
+
+    <label>Game</label>
+    <select id="game">
+      <option value="">-- Pilih Game --</option>
+      <option value="Free Fire">Free Fire</option>
+      <option value="Mobile Legends">Mobile Legends</option>
+    </select>
+
+    <label>User ID</label>
+    <input type="text" id="userid" placeholder="Masukkan ID">
+
+    <label>Nominal</label>
+    <select id="nominal">
+      <option value="">-- Pilih Nominal --</option>
+      <option value="86">86 Diamond</option>
+      <option value="172">172 Diamond</option>
+    </select>
+
+    <button onclick="order()">Order Sekarang</button>
+
+    <div id="hasil"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
